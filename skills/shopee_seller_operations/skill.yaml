@@ -1,0 +1,8 @@
+name: "shopee_seller_operations"
+title: "Shopee Seller Operations"
+description: "Run Shopee Seller Centre listing, shop decoration, and chat monitoring work with explicit inclusions, exclusions, exact prices and stock, safe area checks, verified results, and progress reports the user does not have to chase."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
