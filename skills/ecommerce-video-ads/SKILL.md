@@ -146,3 +146,11 @@ Models on varg (prices only from `estimate_cost`): stills `nano_banana_2_1` / `g
 | [references/models-and-prompts.md](references/models-and-prompts.md) | Pipelines, varg model ids, copyable prompts |
 | [references/questions.md](references/questions.md) | The 25 questions sellers ask most, answered |
 | [references/sources.md](references/sources.md) | Where every number comes from |
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `ai-ugc-ad-video` → `references/merged-ai-ugc-ad-video.md`
+- `tiktok-shop-video` → `references/merged-tiktok-shop-video.md`
+- `product-video-hooks` → `references/merged-product-video-hooks.md`
+- `product-photo-to-video` → `references/merged-product-photo-to-video.md`

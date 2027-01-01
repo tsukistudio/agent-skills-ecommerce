@@ -1,6 +1,6 @@
 ---
 name: shopee_seller_operations
-description: Operasi Shopee Seller Centre brand produk: ubah listing, harga, stok, variasi, deskripsi produk. Kunci scope dan eksklusi dulu, verifikasi hasil live sesudahnya.
+description: Operasi Shopee Seller Centre KinanFresh: ubah listing, harga, stok, variasi, deskripsi produk. Kunci scope dan eksklusi dulu, verifikasi hasil live sesudahnya.
 ---
 
 # Shopee Seller Operations
