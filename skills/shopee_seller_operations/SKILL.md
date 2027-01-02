@@ -1,6 +1,6 @@
 ---
 name: shopee_seller_operations
-description: Operasi Shopee Seller Centre KinanFresh: ubah listing, harga, stok, variasi, deskripsi produk. Kunci scope dan eksklusi dulu, verifikasi hasil live sesudahnya.
+description: Operasi Shopee Seller Centre: ubah listing, harga, stok, variasi, deskripsi produk, diagnosa payout affiliate. Kunci scope dan eksklusi dulu, verifikasi hasil live sesudahnya.
 ---
 
 # Shopee Seller Operations
@@ -57,6 +57,16 @@ description: Operasi Shopee Seller Centre KinanFresh: ubah listing, harga, stok,
 
 - Stop a monitoring check immediately when the user cancels it, and confirm the schedule is removed. Never restart a cancelled check on your own, even when the underlying block later clears.
 
+## Diagnose affiliate payout blocks from the payment settings
+
+- When affiliate earnings cannot be withdrawn or paid out, check the account status and the payment and tax settings before assuming the account is frozen. An active account with blank identity, tax, or bank details cannot be paid, however many payouts are waiting.
+
+- Count the failed or unpaid payouts and their amount range from the payout history, and name exactly which fields are blank. Report that list as the blocker instead of a general statement that payment failed.
+
+- Ask the user to supply the identity, tax, and bank documents the platform requires through its own settings or a secure flow. Never ask for identity numbers, tax numbers, or bank account numbers in chat, and never store them in memory or files.
+
+- Reach the account through the official site or app, never through a login link forwarded in a message. Verify the signed in account before reading payout history or changing payment settings, and change nothing until the user supplies the missing documents.
+
 ## Report progress so the user never chases it
 
 - Report progress during a long batch without being asked, with counts done, counts left, and what is blocked.
@@ -75,7 +85,7 @@ description: Operasi Shopee Seller Centre KinanFresh: ubah listing, harga, stok,
 
 ## Websites
 
-- [Shopee Seller Centre](https://seller.shopee.co.id/) for listing, variation, price, and stock edits, shop decoration, and chat checks. Carry the inclusion list, exclusion list, exact prices and stock, tab rule, and download limits into `browser.browse`, and verify each saved product, each named exclusion, and the live shop page there.
+- [Shopee Seller Centre](https://seller.shopee.co.id/) for listing, variation, price, and stock edits, shop decoration, chat checks, and affiliate payout and payment setting checks. Carry the inclusion list, exclusion list, exact prices and stock, tab rule, and download limits into `browser.browse`, and verify each saved product, each named exclusion, and the live shop page there.
 
 ## Alternatives for better results
 
